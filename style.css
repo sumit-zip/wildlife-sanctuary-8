@@ -1,159 +1,181 @@
-/* CSS Variables allow us to save colors and use them easily */
-:root {
-  --forest: #1f3d2c;
-  --leaf: #3c6e47;
-  --gold: #d9a441;
-  --cream: #fbf6ea;
-  --card: #ffffff;
-  --text: #28321f;
-}
-
-/* Universal Reset - removes default browser spacing */
+/* CSS reset for uniform margins and padding calculations */
 * {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
+/* Base Body Styling */
 body {
-  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
-  /* A simple background color is easier to explain in a viva than complex gradients */
-  background-color: var(--cream);
-  color: var(--text);
+    font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+    background-color: #fbf6ea; /* Soft Cream Color */
+    color: #28321f; /* Forest Dark Text */
 }
 
-/* HEADER DESIGN */
+/* Header Banner Section */
 header {
-  text-align: center;
-  padding: 50px 20px 40px;
-  background-color: var(--forest);
-  color: #ffffff;
+    background-color: #1f3d2c; /* Forest Green */
+    text-align: center;
+    padding: 50px 20px;
+    color: #ffffff;
 }
 
 header h1 {
-  font-size: 2.6rem;
-  margin-bottom: 10px;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
 }
 
 header p {
-  font-size: 1.1rem;
-  color: var(--gold);
-  max-width: 700px;
-  margin: 0 auto;
+    font-size: 1.1rem;
+    color: #d9a441; /* Warm Gold */
+    max-width: 700px;
+    margin: 0 auto; /* Centers the paragraph text block */
 }
 
-/* CONTAINER - keeps everything centered on the screen */
+/* Container to contain all the content blocks */
 .container {
-  max-width: 1100px;
-  margin: 0 auto; /* This centers the container */
-  padding: 20px 24px 80px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
 }
 
-/* ANIMAL CARD DESIGN */
+/* Introduction Paragraph Block Design */
+.about-section {
+    background-color: #ffffff;
+    border: 2px solid #3c6e47; /* Leaf Green border */
+    border-radius: 15px;
+    padding: 25px 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.about-section h2 {
+    color: #1f3d2c;
+    margin-bottom: 12px;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #d9a441; /* Gold underline decorative bar */
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.about-section p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #33452b;
+}
+
+/* Card layout holding image and description side-by-side */
 .long-card {
-  background: var(--card);
-  border-radius: 20px;
-  overflow: hidden; /* Keeps images inside the rounded corners */
-  box-shadow: 0 10px 25px rgba(0,0,0,0.2); /* Gives a 3D shadow effect */
-  margin-bottom: 32px;
-  display: flex; /* Flexbox puts the image and text side-by-side */
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    display: flex; /* Creates the row structure for columns */
+    overflow: hidden; /* Keeps image borders nicely rounded inside the card */
 }
 
-/* Hover effect when mouse is over the card */
-.long-card:hover {
-  transform: translateY(-6px); /* Moves card up slightly */
-  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
-}
-
-/* IMAGE SIDE */
+/* Image container setting standard column width */
 .long-card .image-side {
-  width: 38%; /* Takes up 38% of the card width */
+    width: 35%;
 }
 
 .long-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover; /* Stops images from stretching */
-  display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Prevents the animal photos from stretching */
+    display: block;
 }
 
-/* TEXT SIDE */
+/* Content block setting up texts and media player */
 .long-card .content-side {
-  width: 62%; /* Takes up the remaining 62% */
-  padding: 32px 36px;
-  display: flex;
-  flex-direction: column; /* Stacks text elements vertically */
+    width: 65%;
+    padding: 30px;
 }
 
 .long-card h2 {
-  font-size: 1.85rem;
-  color: var(--forest);
-  margin-bottom: 6px;
+    font-size: 1.8rem;
+    color: #1f3d2c;
+    margin-bottom: 5px;
 }
 
 .long-card .latin {
-  font-style: italic;
-  font-size: 0.95rem;
-  color: #6b7a5e;
-  margin-bottom: 16px;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #6b7a5e;
+    margin-bottom: 15px;
 }
 
 .long-card p {
-  font-size: 1rem;
-  line-height: 1.55;
-  color: #33452b;
-  margin-bottom: 18px;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #33452b;
+    margin-bottom: 15px;
 }
 
-/* NOTE BOX */
+/* Special spotlight alert box for specific highlights */
 .note {
-  font-size: 0.85rem;
-  color: #a3771f;
-  background: #fff5dc;
-  border-left: 4px solid var(--gold);
-  padding: 10px 16px;
-  border-radius: 6px;
-  margin-bottom: 16px;
+    font-size: 0.85rem;
+    color: #a3771f;
+    background-color: #fff5dc;
+    border-left: 4px solid #d9a441;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-bottom: 15px;
 }
 
-/* AUDIO PLAYER */
+/* Native audio control formatting */
 audio {
-  width: 100%;
-  margin-bottom: 12px;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
 }
 
-/* SOURCE TEXT */
+/* Reference line metadata markup */
 .source {
-  font-size: 0.78rem;
-  color: #888888;
-  text-align: right;
-  margin-top: auto; /* Pushes the source text to the bottom */
-  padding-top: 12px;
-  border-top: 1px solid #eeeeee;
+    font-size: 0.8rem;
+    color: #888888;
+    text-align: right;
+    padding-top: 10px;
+    border-top: 1px solid #eeeeee;
 }
 
-/* FOOTER */
+/* Website Footer */
 footer {
-  text-align: center;
-  color: #ffffff;
-  padding: 28px;
-  font-size: 0.9rem;
-  background-color: var(--forest);
+    text-align: center;
+    color: #ffffff;
+    padding: 30px 20px;
+    background-color: #1f3d2c;
+    line-height: 1.8;
 }
 
-/* MEDIA QUERY - For mobile phones and smaller screens */
-@media (max-width: 860px) {
-  .long-card {
-    flex-direction: column; /* Stacks image on top of text on mobile */
-  }
-  
-  .long-card .image-side {
-    width: 100%;
-    height: 260px;
-  }
-  
-  .long-card .content-side {
-    width: 100%;
-  }
+.footer-content p {
+    font-size: 1rem;
+}
+
+.footer-content strong {
+    color: #d9a441; /* Highlights headings in gold */
+}
+
+.footer-note {
+    font-size: 0.8rem;
+    color: #a4bfa7; /* Subdued sage green color */
+    margin-top: 10px;
+    border-top: 1px dashed #3c6e47;
+    padding-top: 8px;
+}
+
+/* Responsive view layout for mobile screens or small displays */
+@media (max-width: 800px) {
+    .long-card {
+        flex-direction: column; /* Shifts layouts from horizontal row to vertical stacked column */
+    }
+    
+    .long-card .image-side {
+        width: 100%;
+        height: 250px;
+    }
+    
+    .long-card .content-side {
+        width: 100%;
+    }
 }
